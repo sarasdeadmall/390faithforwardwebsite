@@ -1,0 +1,455 @@
+.albert-sans {
+  font-family: "Albert Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-regular {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header{
+    background-color: #6A994E;
+    color: white;
+    display: flex;
+    flex-direction:row;
+    padding:.2dvh;
+}
+
+header h1{
+    letter-spacing:3px;
+        white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+header >ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav{
+    display:flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+header nav ul{
+    display:flex;
+    list-style-type: none;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+header nav ul a{
+    color:white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+header nav ul a:hover{
+    color:#e1e1e1;
+    text-decoration: none;
+}
+
+header nav ul a:active{
+    color:#A4A4A4;
+    text-decoration: none;
+}
+
+.faithforwardlogo {
+    width:75px;
+    height:75px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: .3rem;
+    padding-bottom: .3rem;
+    filter: drop-shadow(0px 3px 5px rgb(66, 86, 39));
+}
+
+.angelarmslogo {
+    width:75px;
+    height:75px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: .3rem;
+    padding-bottom: .3rem;
+    filter: drop-shadow(0px 3px 5px rgb(66, 86, 39));
+    margin-left: auto;
+}
+
+.brighterpathslogo {
+    width:75px;
+    height:75px;
+    padding-right: 1rem;
+    padding-top: .3rem;
+    padding-bottom: .3rem;
+    filter: drop-shadow(0px 3px 5px rgb(66, 86, 39));
+}
+
+.faithforwardlogomain {
+    width:200px;
+    padding: 2rem;
+    display: block;
+    margin: 0 auto;
+}
+
+.landingpageholder .landingpage{
+    margin: 0 auto;
+    text-align: center;
+    font-size: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: rgb(255, 255, 255);
+    max-width: 1500px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.landingpageholder{
+    font-family: system-ui;
+    background-image: url("https://images.squarespace-cdn.com/content/v1/61406dfb853c5a1ec89e4702/60f40d4a-fdf9-4f10-96be-19c5af13d590/AdobeStock_308934934.jpeg?format=2500w");
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-direction:column;
+}
+
+.donatebutton {
+    display: inline-block;
+    background-color: #3F5E3B;
+    color: #E6EAD6;
+    padding: 18px 40px;
+    border-radius: 20px;
+    font-size: 28px;
+    font-weight: 500;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+.donatebutton:hover {
+  background-color: #2e492b;
+}
+
+.donatebutton:active {
+    background-color: #20341e;
+}
+
+.emergencycontact{
+    background-color: white;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    margin-top: 3rem;
+    font-family: "Helvetica", sans-serif;
+}
+
+.emergencycontact hr {
+    border: none;
+    border-top: 2px solid #333;
+    margin-bottom: 40px;
+}
+
+.emergencycontact p{
+    font-size: 20px;
+}
+
+.divider{
+    background-color: black;
+    padding: 1px;
+}
+
+/* LOCATION SECTION */
+
+.locations{
+    background-color: #D9D9D9;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-family: "Helvetica", sans-serif;
+    margin: 0;
+    font-size: 30px;
+}
+
+.locations hr {
+    border: none;
+    border-top: 2px solid #333;
+    margin-bottom: 40px;
+}
+
+.locationrow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 70px 90px;
+}
+
+.locationtext {
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+.locationmap img {
+    width: 350px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+}
+
+/* TESTIMONIAL SECTION */
+.testimonials {
+    font-family: "Helvetica", sans-serif;
+    background-color: white;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.testimonials h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.testimonials hr {
+    border: none;
+    border-top: 2px solid #333;
+    margin-bottom: 40px;
+}
+
+.testimonialrow {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 80px 0px;
+}
+
+.testimonialrow.center {
+    justify-content:end;
+    text-align: center;
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+}
+
+.quote {
+    font-size: 22px;
+    line-height: 1.4;
+    max-width: 600px;
+}
+
+/* BOOKS SECTIONS */
+.books {
+    background-color: #EEFFC5;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-family: "Helvetica", sans-serif;
+}
+
+.books h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.books hr {
+    border: none;
+    border-top: 2px solid #333;
+    margin-bottom: 40px;
+}
+
+.bookcontent {
+    background-color: #EEFFC5;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 120px 60px;
+    gap: 70px;
+}
+
+.bookimage {
+    width: 400px;
+    height: auto;
+    filter: drop-shadow(0px 5px 5px #000);
+}
+
+.bookcontent h1 {
+    font-size: 45px;
+    margin-bottom: 30px;
+    line-height: 1.4;
+    font-family: "Helvetica", sans-serif;
+}
+
+.textcontainer {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-left: auto;
+}
+
+.angelarmsbookname {
+    margin: 0px;
+}
+
+.angelarmsbookprice {
+    margin-top: -10px;
+}
+
+footer {
+    /* background-color: #386641; */
+    background-image: url("footerbackground.png");
+    background-size:cover;
+    margin: 0;
+    font-family: "Helvetica", sans-serif;
+}
+
+footer h1{
+    color: white;
+}
+
+footer p{
+    color: white;
+}
+
+.footertext {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+.contactinfo {
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+}
+
+.socialmedia {
+    text-align: right;
+}
+
+.socialmedia h1 {
+    margin-bottom: 20px;
+    margin-top: -10px;
+    font-size: 1.8rem;
+}
+
+.socialmediaicons {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 25px;
+}
+
+.socialmediaicons button {
+    width: 70px;
+    height: 70px;
+    border-radius: 15px;
+    background: white;
+    padding: 10px;
+}
+
+.socialmediaicons button:hover {
+    background: rgb(227, 227, 227);
+}
+
+.socialmediaicons button:active {
+    background: rgb(179, 179, 179);
+}
+
+.eventholder{
+    font-family: system-ui;
+    background-image: url("https://images.squarespace-cdn.com/content/v1/61406dfb853c5a1ec89e4702/60f40d4a-fdf9-4f10-96be-19c5af13d590/AdobeStock_308934934.jpeg?format=2500w");
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-direction:column;
+}
+
+.eventholder .events{
+    margin: 0 auto;
+    text-align: flex-start;
+    font-size: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: #ffffff;
+    max-width: 1500px;
+    width: 1200px;
+    display: column;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 3rem;
+    padding: 0 40px 60px;
+    gap: 70px;
+    margin-bottom: 3rem;
+}
+
+.eventholder .events h1 {
+    font-size: 45px;
+    margin-bottom: 30px;
+    line-height: 1.4;
+    font-family: "Helvetica", sans-serif;
+}
+
+.eventholder .events hr {
+    border: none;
+    border-top: 2px solid #333;
+    margin-bottom: 40px;
+}
+
+.calendar {
+display: grid;
+grid-template-columns: repeat(7, 169px);
+grid-template-rows: repeat(5, 140px);
+gap: 2px;
+background: #ccc;
+padding: 2px;
+justify-content: center;
+}
+
+.day {
+background: #d9d9d9;
+position: relative;
+padding: 8px;
+font-size: 30px;
+}
+
+.event {
+background: #a8c56c;
+position: absolute;
+bottom: 0;
+left: 0;
+right: 0;
+top: 0;
+padding: 40px 10px 10px;
+font-size: 20px;
+text-align: center;
+font-weight: bold;
+}
+
+.event span.day-number {
+position: absolute;
+top: 8px;
+left: 8px;
+font-size: 30px;
+}
+
+.eventholder .events p {
+    font-size: 24px;
+}
